@@ -1,6 +1,6 @@
 # MultiDot Releases
 
-Official desktop release assets and online user guide links for **MultiDot**.
+Official desktop release assets and user guides for **MultiDot**.
 
 - Website: https://www.multidotalbum.com
 - Download page: https://www.multidotalbum.com/download
@@ -20,10 +20,12 @@ The official website also hosts the same installers: https://www.multidotalbum.c
 - macOS DMGs: signed with Developer ID and notarized by Apple (Gatekeeper accepted).
 - SHA-256: [SHA256SUMS.txt](https://github.com/maleRjc/MultiDot_Release/releases/download/v2.0.9/SHA256SUMS.txt)
 
-## User guides (online)
+## 使用指南 / User Guides
 
-- [简体中文](https://www.multidotalbum.com/guide?lang=zh-CN)
-- [繁體中文](https://www.multidotalbum.com/guide?lang=zh-TW)
-- [English](https://www.multidotalbum.com/guide?lang=en)
+以下文件与本 README 位于同一目录，点击即可在当前仓库直接阅读：
+
+- [简体中文](User_Guide_zh-CN.md)
+- [繁體中文](User_Guide_zh-TW.md)
+- [English](User_Guide_en-US.md)
 
 The MultiDot source code is not part of this repository.
