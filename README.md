@@ -7,7 +7,7 @@ Official desktop release assets and offline user guides for **MultiDot**.
 - Online user guide: https://www.multidotalbum.com/guide
 - Support: support@multidotalbum.com
 
-## Latest desktop release: v2.0.9
+## Latest desktop release: v2.0.9 (Build 240)
 
 | Platform | File |
 | --- | --- |
@@ -16,6 +16,10 @@ Official desktop release assets and offline user guides for **MultiDot**.
 | macOS 13+ (Intel) | [MultiDot_2.0.9_x64.dmg](https://github.com/maleRjc/MultiDot_Release/releases/download/v2.0.9/MultiDot_2.0.9_x64.dmg) |
 
 The official website also hosts the same installers: https://www.multidotalbum.com/download
+
+- Windows installer: Authenticode signed; Tauri updater signature verified.
+- macOS DMGs: signed with Developer ID and notarized by Apple (Gatekeeper accepted).
+- SHA-256: [SHA256SUMS.txt](https://github.com/maleRjc/MultiDot_Release/releases/download/v2.0.9/SHA256SUMS.txt)
 
 ## Offline user guides
 
