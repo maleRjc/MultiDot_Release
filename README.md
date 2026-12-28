@@ -8,6 +8,8 @@ Official desktop release assets and user guides for **MultiDot**.
 
 ## Latest desktop release: v2.0.9 (Build 240)
 
+> 2026-12-28: The Windows installer was re-issued to stop the previous local backend before replacing files, fixing upgrades from 2.0.8 that failed with a locked `better_sqlite3.node` file.
+
 | Platform | File |
 | --- | --- |
 | Windows 10/11 (x64) | [MultiDot_2.0.9_x64-setup.exe](https://github.com/maleRjc/MultiDot_Release/releases/download/v2.0.9/MultiDot_2.0.9_x64-setup.exe) |
